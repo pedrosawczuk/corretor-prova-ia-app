@@ -1,0 +1,12 @@
+Assunto: Faltam 7 dias de cortesia do Pro
+Pré-cabeçalho: Termina em {{data_fim}}.
+
+Faltam 7 dias
+
+Olá, {{nome}}. Sua cortesia termina em {{data_fim}}. Depois disso, os recursos do Pro, como a exportação em DOCX, ficam indisponíveis.
+
+Assinar o Pro: {{link_planos}}
+
+Ao fim da cortesia, a conta volta para o plano gratuito. Nada é cobrado sem que você assine.
+
+Avallia · contato@avallia.app

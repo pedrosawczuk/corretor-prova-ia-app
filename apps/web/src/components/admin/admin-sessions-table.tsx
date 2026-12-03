@@ -8,7 +8,7 @@ import {
 	CardTitle,
 	Skeleton,
 } from '@app/ui'
-import { Monitor, Smartphone } from 'lucide-react'
+import { Monitor, Smartphone } from '@app/ui/icons'
 import { useAdminSessions } from '@/hooks/use-admin'
 import { formatRelativeDate } from '@/lib/date'
 import { parseDevice } from '@/lib/device'

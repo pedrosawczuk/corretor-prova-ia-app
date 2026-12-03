@@ -12,7 +12,7 @@ import {
 	AlertDialogTitle,
 	toast,
 } from '@app/ui'
-import { Trash2 } from 'lucide-react'
+import { Trash2 } from '@app/ui/icons'
 import { useRouter } from 'next/navigation'
 import type { Classroom } from '@/hooks/use-classrooms'
 import { useDeleteClassroom } from '@/hooks/use-classrooms'

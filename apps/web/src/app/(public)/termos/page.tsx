@@ -27,7 +27,7 @@ import {
 	Scale,
 	Sparkles,
 	UserCheck,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 

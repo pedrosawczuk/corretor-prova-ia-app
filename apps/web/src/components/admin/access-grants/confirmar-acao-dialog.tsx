@@ -11,7 +11,7 @@ import {
 	AlertDialogMedia,
 	AlertDialogTitle,
 } from '@app/ui'
-import { Ban } from 'lucide-react'
+import { Ban } from '@app/ui/icons'
 
 interface ConfirmarAcaoDialogProps {
 	open: boolean

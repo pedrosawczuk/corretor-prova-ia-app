@@ -1,7 +1,7 @@
 'use client'
 
 import { Skeleton } from '@app/ui'
-import { LayoutDashboard } from 'lucide-react'
+import { LayoutDashboard } from '@app/ui/icons'
 import { useClassrooms } from '@/hooks/use-classrooms'
 import { CriarTurmaDialog } from './criar-turma-dialog'
 import { TurmaCard } from './turma-card'

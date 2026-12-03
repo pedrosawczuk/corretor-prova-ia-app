@@ -1,4 +1,5 @@
 import { cva, type VariantProps } from 'class-variance-authority'
+import * as React from 'react'
 import {
 	AlertCircle,
 	AlertTriangle,
@@ -7,8 +8,7 @@ import {
 	EyeOff,
 	Loader2,
 	X,
-} from 'lucide-react'
-import * as React from 'react'
+} from '../icons'
 import { cn } from '../lib/utils'
 
 const inputContainerVariants = cva(

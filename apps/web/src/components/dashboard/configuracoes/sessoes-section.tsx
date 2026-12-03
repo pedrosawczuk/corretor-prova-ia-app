@@ -24,7 +24,7 @@ import {
 	MonitorSmartphone,
 	ShieldAlert,
 	Smartphone,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import Link from 'next/link'
 import * as React from 'react'
 import { ApiError, apiClient } from '@/lib/api-client'

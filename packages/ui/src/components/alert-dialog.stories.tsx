@@ -6,7 +6,7 @@ import {
 	Info,
 	Sparkles,
 	Trash2,
-} from 'lucide-react'
+} from '../icons'
 import {
 	AlertDialog,
 	AlertDialogAction,

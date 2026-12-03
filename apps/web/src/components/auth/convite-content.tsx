@@ -1,7 +1,7 @@
 'use client'
 
 import { Button, Skeleton } from '@app/ui'
-import { ArrowRight, CheckCircle2, Gift, MailWarning } from 'lucide-react'
+import { ArrowRight, CheckCircle2, Gift, MailWarning } from '@app/ui/icons'
 import Link from 'next/link'
 import { useInviteLookup } from '@/hooks/use-invite-lookup'
 import { formatDate } from '@/lib/date'

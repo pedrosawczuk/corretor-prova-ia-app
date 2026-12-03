@@ -19,8 +19,8 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
+import { MailPlus, Send } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { MailPlus, Send } from 'lucide-react'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'
 import { useCreateInvite } from '@/hooks/use-admin-access-grants'

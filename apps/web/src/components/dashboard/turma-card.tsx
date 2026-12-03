@@ -1,5 +1,5 @@
 import { Badge, Card, CardContent, CardHeader, CardTitle } from '@app/ui'
-import { Users } from 'lucide-react'
+import { Users } from '@app/ui/icons'
 import Link from 'next/link'
 import type { Classroom } from '@/hooks/use-classrooms'
 import { useSubjectNameMap } from '@/hooks/use-subjects'

@@ -1,6 +1,6 @@
 import { cva, type VariantProps } from 'class-variance-authority'
-import { AlertCircle, AlertTriangle, CheckCircle2, Info, X } from 'lucide-react'
 import * as React from 'react'
+import { AlertCircle, AlertTriangle, CheckCircle2, Info, X } from '../icons'
 import { cn } from '../lib/utils'
 
 const alertVariants = cva(

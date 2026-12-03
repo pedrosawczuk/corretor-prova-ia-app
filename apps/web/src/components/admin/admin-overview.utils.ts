@@ -1,5 +1,5 @@
 import dayjs from '@app/dayjs'
-import { Activity, MonitorSmartphone, Users } from 'lucide-react'
+import { Activity, MonitorSmartphone, Users } from '@app/ui/icons'
 
 export const SIGNUP_HISTORY_DAYS = 30
 export const EXAMS_HISTORY_DAYS = 30

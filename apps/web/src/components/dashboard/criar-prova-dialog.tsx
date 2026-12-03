@@ -9,7 +9,7 @@ import {
 	DialogTitle,
 	toast,
 } from '@app/ui'
-import { Sparkles } from 'lucide-react'
+import { Sparkles } from '@app/ui/icons'
 import { useCreateExam } from '@/hooks/use-exams'
 import { toastApiError } from '@/lib/api-error-handler'
 import { CriarProvaForm } from './criar-prova-form'

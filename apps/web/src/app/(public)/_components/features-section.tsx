@@ -6,7 +6,7 @@ import {
 	Sparkles,
 	UserCheck,
 	Zap,
-} from 'lucide-react'
+} from '@app/ui/icons'
 
 export function FeaturesSection() {
 	return (

@@ -6,7 +6,7 @@ import {
 	CardHeader,
 	CardTitle,
 } from '@app/ui'
-import { Camera, CheckCircle } from 'lucide-react'
+import { Camera, CheckCircle } from '@app/ui/icons'
 
 export function HowItWorksSection() {
 	return (

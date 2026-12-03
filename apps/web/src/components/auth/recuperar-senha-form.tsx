@@ -11,8 +11,8 @@ import {
 	FormMessage,
 	Input,
 } from '@app/ui'
+import { ArrowLeft, CheckCircle2, Mail, SendHorizonal } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowLeft, CheckCircle2, Mail, SendHorizonal } from 'lucide-react'
 import Link from 'next/link'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'

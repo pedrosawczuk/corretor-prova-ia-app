@@ -11,7 +11,7 @@ import {
 	DialogTrigger,
 	toast,
 } from '@app/ui'
-import { BookOpen, Plus } from 'lucide-react'
+import { BookOpen, Plus } from '@app/ui/icons'
 import * as React from 'react'
 import { useCreateAdminSubject } from '@/hooks/use-admin-subjects'
 import { toastApiError } from '@/lib/api-error-handler'

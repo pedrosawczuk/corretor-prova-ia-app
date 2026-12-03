@@ -1,0 +1,12 @@
+Assunto: Seu código de acesso à Avallia
+Pré-cabeçalho: Use o código para concluir o login.
+
+Seu código de verificação
+
+Olá, {{nome}}. Digite o código abaixo para concluir o login.
+
+{{codigo}}
+
+O código expira em poucos minutos. Se você não tentou entrar, troque sua senha.
+
+Avallia · contato@avallia.app

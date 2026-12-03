@@ -16,7 +16,7 @@ import {
 	CreditCard,
 	Wallet,
 	XCircle,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import { usePathname, useRouter } from 'next/navigation'
 import * as React from 'react'
 import type { PlanSlug, RecurringPlanSlug } from '@/hooks/use-billing'

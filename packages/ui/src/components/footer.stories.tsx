@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { Globe, Mail, MessageSquare, Share2, Sparkles } from 'lucide-react'
+import { Globe, Mail, MessageSquare, Share2, Sparkles } from '../icons'
 import { Badge } from './badge'
 import {
 	Footer,

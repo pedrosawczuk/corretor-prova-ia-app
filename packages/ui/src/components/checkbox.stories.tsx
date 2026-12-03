@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { Scan, ShieldCheck, Sparkles } from 'lucide-react'
 import * as React from 'react'
+import { Scan, ShieldCheck, Sparkles } from '../icons'
 import { Checkbox } from './checkbox'
 
 const meta: Meta<typeof Checkbox> = {

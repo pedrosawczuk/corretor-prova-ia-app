@@ -6,7 +6,7 @@ import {
 	ChevronLeft,
 	ChevronRight,
 	RotateCcw,
-} from 'lucide-react'
+} from '@app/ui/icons'
 
 export interface CorrigirProvaReviewPage {
 	id: string

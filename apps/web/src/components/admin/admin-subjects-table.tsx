@@ -10,7 +10,7 @@ import {
 	Pagination,
 	Skeleton,
 } from '@app/ui'
-import { Pencil, Trash2 } from 'lucide-react'
+import { Pencil, Trash2 } from '@app/ui/icons'
 import * as React from 'react'
 import { useAdminSubjects } from '@/hooks/use-admin-subjects'
 import type { Subject } from '@/hooks/use-subjects'

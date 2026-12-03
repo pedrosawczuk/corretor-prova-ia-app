@@ -10,7 +10,7 @@ import {
 	Skeleton,
 	toast,
 } from '@app/ui'
-import { Trash2 } from 'lucide-react'
+import { Trash2 } from '@app/ui/icons'
 import * as React from 'react'
 import {
 	type AdminPrivilegedEmail,

@@ -1,0 +1,71 @@
+{
+  "name": "@app/icons-avallia",
+  "style": "avallia-outline",
+  "framework": "react",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "prova",
+      "label": "Prova",
+      "group": "produto",
+      "tags": [],
+      "component": "ProvaIcon"
+    },
+    {
+      "name": "gabarito",
+      "label": "Gabarito",
+      "group": "produto",
+      "tags": [],
+      "component": "GabaritoIcon"
+    },
+    {
+      "name": "scanner",
+      "label": "Scanner",
+      "group": "produto",
+      "tags": [],
+      "component": "ScannerIcon"
+    },
+    {
+      "name": "turma",
+      "label": "Turma",
+      "group": "produto",
+      "tags": [],
+      "component": "TurmaIcon"
+    },
+    {
+      "name": "revisao-manual",
+      "label": "Revisão manual",
+      "group": "produto",
+      "tags": [],
+      "component": "RevisaoManualIcon"
+    },
+    {
+      "name": "geracao-ia",
+      "label": "Geração com IA",
+      "group": "produto",
+      "tags": [],
+      "component": "GeracaoIaIcon"
+    },
+    {
+      "name": "vazio-provas",
+      "label": "Sem provas",
+      "group": "estados vazios",
+      "tags": [],
+      "component": "VazioProvasIcon"
+    },
+    {
+      "name": "vazio-turmas",
+      "label": "Sem turmas",
+      "group": "estados vazios",
+      "tags": [],
+      "component": "VazioTurmasIcon"
+    },
+    {
+      "name": "vazio-resultados",
+      "label": "Sem resultados",
+      "group": "estados vazios",
+      "tags": [],
+      "component": "VazioResultadosIcon"
+    }
+  ]
+}

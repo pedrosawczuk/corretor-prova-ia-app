@@ -11,8 +11,8 @@ import {
 	FormMessage,
 	Input,
 } from '@app/ui'
+import { ArrowLeft, CheckCircle2, KeyRound, Lock } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowLeft, CheckCircle2, KeyRound, Lock } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import * as React from 'react'

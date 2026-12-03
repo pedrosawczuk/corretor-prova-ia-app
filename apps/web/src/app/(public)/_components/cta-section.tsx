@@ -1,5 +1,5 @@
 import { Button } from '@app/ui'
-import { ArrowRight, CheckCircle, Sparkles } from 'lucide-react'
+import { ArrowRight, CheckCircle, Sparkles } from '@app/ui/icons'
 import Link from 'next/link'
 
 export function CtaSection() {

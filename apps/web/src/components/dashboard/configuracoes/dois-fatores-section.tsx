@@ -13,7 +13,7 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
-import { Check, Copy, KeyRound, ShieldAlert, ShieldCheck } from 'lucide-react'
+import { Check, Copy, KeyRound, ShieldAlert, ShieldCheck } from '@app/ui/icons'
 import Image from 'next/image'
 import QRCode from 'qrcode'
 import * as React from 'react'

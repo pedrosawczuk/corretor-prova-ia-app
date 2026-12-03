@@ -22,7 +22,7 @@ import {
 	MonitorSmartphone,
 	Star,
 	Users,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { BrandIcon } from '@/components/brand-icon'

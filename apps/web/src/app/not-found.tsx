@@ -1,5 +1,5 @@
 import { Badge, Button } from '@app/ui'
-import { ArrowLeft, Home, LifeBuoy, SearchX } from 'lucide-react'
+import { ArrowLeft, Home, LifeBuoy, SearchX } from '@app/ui/icons'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { LandingFooter, LandingHeader } from './(public)/_components'

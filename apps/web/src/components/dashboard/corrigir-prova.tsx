@@ -17,7 +17,7 @@ import {
 	Download,
 	ScanLine,
 	SearchX,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import * as React from 'react'

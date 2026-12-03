@@ -13,7 +13,6 @@ import {
 	Separator,
 	toast,
 } from '@app/ui'
-import { zodResolver } from '@hookform/resolvers/zod'
 import {
 	ArrowLeft,
 	ArrowRight,
@@ -21,7 +20,8 @@ import {
 	Lock,
 	Mail,
 	User,
-} from 'lucide-react'
+} from '@app/ui/icons'
+import { zodResolver } from '@hookform/resolvers/zod'
 import Link from 'next/link'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'

@@ -9,7 +9,7 @@ import {
 	Search,
 	Sparkles,
 	User,
-} from 'lucide-react'
+} from '../icons'
 import { Input } from './input'
 
 const meta: Meta<typeof Input> = {

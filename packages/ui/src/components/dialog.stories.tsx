@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { Pencil, Plus, Settings, Users } from 'lucide-react'
 import * as React from 'react'
+import { Pencil, Plus, Settings, Users } from '../icons'
 import { Button } from './button'
 import {
 	Dialog,

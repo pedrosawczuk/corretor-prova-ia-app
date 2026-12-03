@@ -11,7 +11,7 @@ import {
 	Info,
 	Sparkles,
 	Users,
-} from 'lucide-react'
+} from '../icons'
 import { Badge } from './badge'
 
 const meta: Meta<typeof Badge> = {

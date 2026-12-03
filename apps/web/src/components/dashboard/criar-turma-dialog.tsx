@@ -11,7 +11,7 @@ import {
 	DialogTrigger,
 	toast,
 } from '@app/ui'
-import { Plus, Users } from 'lucide-react'
+import { Plus, Users } from '@app/ui/icons'
 import * as React from 'react'
 import { useCreateClassroom } from '@/hooks/use-classrooms'
 import { toastApiError } from '@/lib/api-error-handler'

@@ -1,0 +1,87 @@
+{
+ "name": "avallia-outline",
+ "grid": 24,
+ "live": 20,
+ "paint": "stroke",
+ "prefix": "ic",
+ "stroke": {
+  "width": 1.75,
+  "linecap": "round",
+  "linejoin": "round"
+ },
+ "radius": {
+  "outer": 2,
+  "inner": 1
+ },
+ "tones": {
+  "line": {
+   "fallbackOpacity": 1
+  }
+ },
+ "palette": {
+  "light": {
+   "default": {
+    "line": "#5C636A"
+   },
+   "hover": {
+    "line": "#0C0D0E"
+   },
+   "active": {
+    "line": {
+     "hex": "#6E56CF",
+     "token": "--brand-primary"
+    }
+   },
+   "disabled": {
+    "line": "#B6BABE"
+   }
+  },
+  "dark": {
+   "default": {
+    "line": "#969CA2"
+   },
+   "hover": {
+    "line": "#F8FAFC"
+   },
+   "active": {
+    "line": "#9281D5"
+   },
+   "disabled": {
+    "line": "#454A4F"
+   }
+  }
+ },
+ "sizes": [
+  16,
+  20,
+  24,
+  48
+ ],
+ "darkMode": "class",
+ "context": {
+  "font": "Sora, sans-serif",
+  "radius": 8,
+  "brand": "#6E56CF",
+  "onBrand": "#FFFFFF",
+  "surface": "#FFFFFF",
+  "sidebar": "#F8FAFC",
+  "text": "#0C0D0E",
+  "border": "#D4D6D8",
+  "surfaceDark": "#171A1C",
+  "sidebarDark": "#0C0D0E",
+  "textDark": "#F8FAFC",
+  "borderDark": "#2A2E32"
+ },
+ "rationale": [
+  {
+   "decision": "traço 1,75 e grade 24",
+   "because": "mesmo traço dos ícones de interface",
+   "source": "docs/design-system.md"
+  },
+  {
+   "decision": "ativo em --brand-primary; no escuro #9281D5",
+   "because": "#6E56CF dá 3,6:1 no escuro",
+   "source": "brand/nova/palette.md"
+  }
+ ]
+}

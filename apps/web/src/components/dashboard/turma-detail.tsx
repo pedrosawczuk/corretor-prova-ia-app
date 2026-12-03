@@ -9,7 +9,7 @@ import {
 	Sparkles,
 	Trash2,
 	Users,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import Link from 'next/link'
 import * as React from 'react'
 import { useClassroom } from '@/hooks/use-classrooms'
