@@ -1,7 +1,7 @@
 'use client'
 
 import { Badge, Button, Card, CardContent, CardHeader } from '@app/ui'
-import { CreditCard } from 'lucide-react'
+import { CreditCard } from '@app/ui/icons'
 import type { PlanSlug } from '@/hooks/use-billing'
 import { useStartCheckout } from '@/hooks/use-start-checkout'
 import { InformarDocumentoDialog } from './informar-documento-dialog'

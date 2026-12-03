@@ -8,7 +8,7 @@ import {
 	QrCode,
 	Share2,
 	Sparkles,
-} from 'lucide-react'
+} from '../icons'
 import { Badge } from './badge'
 import { Button } from './button'
 import { Separator } from './separator'

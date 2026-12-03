@@ -20,7 +20,7 @@ import {
 	HeaderNav,
 	HeaderNavItem,
 } from '@app/ui'
-import { Check, FileDown, Mail, MessageSquare, Sparkles } from 'lucide-react'
+import { Check, FileDown, Mail, MessageSquare, Sparkles } from '@app/ui/icons'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAuthSession } from '@/lib/auth-server'

@@ -11,7 +11,7 @@ import {
 	SidebarMenuButton,
 	SidebarMenuItem,
 } from '@app/ui'
-import { LayoutDashboard, LogOut, Settings, Users } from 'lucide-react'
+import { LayoutDashboard, LogOut, Settings, Users } from '@app/ui/icons'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { BrandIcon } from '@/components/brand-icon'

@@ -16,8 +16,8 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
+import { KeyRound, ShieldCheck } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { KeyRound, ShieldCheck } from 'lucide-react'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'
 import type { z } from 'zod'

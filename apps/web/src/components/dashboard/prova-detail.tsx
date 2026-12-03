@@ -27,7 +27,7 @@ import {
 	ScanLine,
 	SearchX,
 	Sparkles,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import Link from 'next/link'
 import * as React from 'react'
 import { useExam, useExportExam, useGenerateExam } from '@/hooks/use-exams'

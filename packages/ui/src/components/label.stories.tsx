@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { BookOpen, FileText, HelpCircle, Sparkles, User } from 'lucide-react'
+import { BookOpen, FileText, HelpCircle, Sparkles, User } from '../icons'
 import { Input } from './input'
 import { Label } from './label'
 

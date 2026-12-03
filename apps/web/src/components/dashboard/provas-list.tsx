@@ -8,7 +8,7 @@ import {
 	CardTitle,
 	Skeleton,
 } from '@app/ui'
-import { FileText } from 'lucide-react'
+import { FileText } from '@app/ui/icons'
 import Link from 'next/link'
 import { useExams } from '@/hooks/use-exams'
 import { formatDate } from '@/lib/date'

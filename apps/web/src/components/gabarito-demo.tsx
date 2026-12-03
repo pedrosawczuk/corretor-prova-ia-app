@@ -1,7 +1,7 @@
 'use client'
 
 import { Badge, Button } from '@app/ui'
-import { Camera, Check, CheckCircle2, RotateCcw } from 'lucide-react'
+import { Camera, Check, CheckCircle2, RotateCcw } from '@app/ui/icons'
 import * as React from 'react'
 
 const initialQuestions = [

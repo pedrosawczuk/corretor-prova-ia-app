@@ -1,7 +1,7 @@
 'use client'
 
 import { Button } from '@app/ui'
-import { Gift } from 'lucide-react'
+import { Gift } from '@app/ui/icons'
 import Link from 'next/link'
 import { useBillingStatus } from '@/hooks/use-billing'
 import { formatDate } from '@/lib/date'

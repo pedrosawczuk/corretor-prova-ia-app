@@ -9,7 +9,7 @@ import {
 	DialogTitle,
 	toast,
 } from '@app/ui'
-import { Pencil } from 'lucide-react'
+import { Pencil } from '@app/ui/icons'
 import type { Classroom } from '@/hooks/use-classrooms'
 import { useUpdateClassroom } from '@/hooks/use-classrooms'
 import { toastApiError } from '@/lib/api-error-handler'

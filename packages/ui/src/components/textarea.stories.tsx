@@ -8,7 +8,7 @@ import {
 	List,
 	Send,
 	Sparkles,
-} from 'lucide-react'
+} from '../icons'
 import { Button } from './button'
 import { Textarea } from './textarea'
 

@@ -1,4 +1,4 @@
-import { CalendarClock, Info } from 'lucide-react'
+import { CalendarClock, Info } from '@app/ui/icons'
 import type { PlanSlug } from '@/hooks/use-billing'
 import { formatDate } from '@/lib/date'
 import { AssinarPlanoCards } from './assinar-plano-cards'

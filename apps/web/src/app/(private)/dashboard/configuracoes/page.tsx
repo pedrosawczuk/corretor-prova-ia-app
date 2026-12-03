@@ -4,7 +4,7 @@ import {
 	ShieldCheck,
 	Trash2,
 	UserRound,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import type { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import { DeletarContaSection } from '@/components/dashboard/configuracoes/deletar-conta-section'

@@ -23,8 +23,8 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
+import { AlertTriangle, Lock, Mail, Trash2 } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { AlertTriangle, Lock, Mail, Trash2 } from 'lucide-react'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'

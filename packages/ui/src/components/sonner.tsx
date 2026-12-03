@@ -1,14 +1,14 @@
 'use client'
 
+import type * as React from 'react'
+import { Toaster as Sonner, toast } from 'sonner'
 import {
 	AlertCircle,
 	AlertTriangle,
 	CheckCircle2,
 	Info,
 	Loader2,
-} from 'lucide-react'
-import type * as React from 'react'
-import { Toaster as Sonner, toast } from 'sonner'
+} from '../icons'
 import { cn } from '../lib/utils'
 
 export type ToasterProps = React.ComponentProps<typeof Sonner>

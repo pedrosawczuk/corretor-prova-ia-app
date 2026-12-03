@@ -12,7 +12,7 @@ import {
 	AlertDialogTitle,
 	toast,
 } from '@app/ui'
-import { Trash2 } from 'lucide-react'
+import { Trash2 } from '@app/ui/icons'
 import { useDeleteAdminSubject } from '@/hooks/use-admin-subjects'
 import type { Subject } from '@/hooks/use-subjects'
 import { toastApiError } from '@/lib/api-error-handler'

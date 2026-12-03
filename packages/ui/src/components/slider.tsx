@@ -1,7 +1,7 @@
 import * as SliderPrimitive from '@radix-ui/react-slider'
 import { cva, type VariantProps } from 'class-variance-authority'
-import { AlertCircle } from 'lucide-react'
 import * as React from 'react'
+import { AlertCircle } from '../icons'
 import { cn } from '../lib/utils'
 
 const sliderTrackVariants = cva(

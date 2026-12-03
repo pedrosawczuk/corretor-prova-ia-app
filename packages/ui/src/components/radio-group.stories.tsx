@@ -1,5 +1,5 @@
 ﻿import type { Meta, StoryObj } from '@storybook/react'
-import { Bot, Sparkles, Zap } from 'lucide-react'
+import { Bot, Sparkles, Zap } from '../icons'
 import { RadioGroup, RadioGroupItem } from './radio-group'
 
 const meta: Meta<typeof RadioGroup> = {

@@ -9,7 +9,7 @@ import {
 	CardHeader,
 	CardTitle,
 } from '@app/ui'
-import { AlertTriangle, CheckCircle2, XCircle } from 'lucide-react'
+import { AlertTriangle, CheckCircle2, XCircle } from '@app/ui/icons'
 import { useReviewSubmissionAnswer } from '@/hooks/use-submissions'
 import { toastApiError } from '@/lib/api-error-handler'
 import { AnswerReadingNote } from './answer-reading-note'

@@ -1,8 +1,8 @@
 import { zodResolver } from '@hookform/resolvers/zod'
 import type { Meta, StoryObj } from '@storybook/react'
-import { BookOpen, Sparkles } from 'lucide-react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'
+import { BookOpen, Sparkles } from '../icons'
 import { Button } from './button'
 import { Checkbox } from './checkbox'
 import {

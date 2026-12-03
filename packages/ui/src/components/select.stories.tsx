@@ -14,7 +14,7 @@ import {
 	Star,
 	Users,
 	Zap,
-} from 'lucide-react'
+} from '../icons'
 import {
 	Select,
 	SelectGroup,

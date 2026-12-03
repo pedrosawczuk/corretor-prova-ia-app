@@ -14,8 +14,8 @@ import {
 	Separator,
 	toast,
 } from '@app/ui'
+import { ArrowRight, Lock, Mail } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowRight, Lock, Mail } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import * as React from 'react'

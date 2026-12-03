@@ -10,7 +10,7 @@ import {
 	QrCode,
 	Sparkles,
 	Users,
-} from 'lucide-react'
+} from '../icons'
 import { Alert, AlertDescription, AlertTitle } from './alert'
 import { Badge } from './badge'
 import { Button } from './button'

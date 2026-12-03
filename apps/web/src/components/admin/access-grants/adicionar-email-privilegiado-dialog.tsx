@@ -22,8 +22,8 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
+import { Plus, Star } from '@app/ui/icons'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { Plus, Star } from 'lucide-react'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'
 import { useCreatePrivilegedEmail } from '@/hooks/use-admin-access-grants'

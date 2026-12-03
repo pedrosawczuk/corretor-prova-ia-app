@@ -9,7 +9,7 @@ import {
 	FooterLinkList,
 	FooterSocial,
 } from '@app/ui'
-import { Mail, MessageSquare, ShieldCheck } from 'lucide-react'
+import { Mail, MessageSquare, ShieldCheck } from '@app/ui/icons'
 import Link from 'next/link'
 import { BrandIcon } from '@/components/brand-icon'
 

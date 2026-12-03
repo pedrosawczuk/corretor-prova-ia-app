@@ -1,5 +1,5 @@
 import { Button } from '@app/ui'
-import { AlertTriangle, ArrowLeft, Home, MailWarning } from 'lucide-react'
+import { AlertTriangle, ArrowLeft, Home, MailWarning } from '@app/ui/icons'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAuthErrorInfo } from '@/lib/auth-error-messages'

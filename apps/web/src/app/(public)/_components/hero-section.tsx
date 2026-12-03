@@ -1,5 +1,5 @@
 import { Badge, Button } from '@app/ui'
-import { ArrowRight, CheckCircle, Sparkles } from 'lucide-react'
+import { ArrowRight, CheckCircle, Sparkles } from '@app/ui/icons'
 import dynamic from 'next/dynamic'
 import Link from 'next/link'
 

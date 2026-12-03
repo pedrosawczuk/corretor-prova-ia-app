@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react'
+import * as React from 'react'
 import {
 	Archive,
 	Copy,
@@ -13,8 +14,7 @@ import {
 	Sparkles,
 	Trash2,
 	User,
-} from 'lucide-react'
-import * as React from 'react'
+} from '../icons'
 import { Badge } from './badge'
 import { Button } from './button'
 import {

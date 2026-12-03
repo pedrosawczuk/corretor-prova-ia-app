@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { Camera, FileText, QrCode, Sparkles } from 'lucide-react'
+import { Camera, FileText, QrCode, Sparkles } from '../icons'
 import { AspectRatio } from './aspect-ratio'
 import { Badge } from './badge'
 import { Button } from './button'

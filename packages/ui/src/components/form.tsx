@@ -1,7 +1,6 @@
 'use client'
 
 import { Slot } from '@radix-ui/react-slot'
-import { AlertCircle } from 'lucide-react'
 import * as React from 'react'
 import {
 	Controller,
@@ -11,6 +10,7 @@ import {
 	FormProvider,
 	useFormContext,
 } from 'react-hook-form'
+import { AlertCircle } from '../icons'
 import { cn } from '../lib/utils'
 import { Label } from './label'
 

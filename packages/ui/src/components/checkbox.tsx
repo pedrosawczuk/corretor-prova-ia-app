@@ -1,7 +1,7 @@
 import * as CheckboxPrimitive from '@radix-ui/react-checkbox'
 import { cva, type VariantProps } from 'class-variance-authority'
-import { AlertCircle, Check, Minus } from 'lucide-react'
 import * as React from 'react'
+import { AlertCircle, Check, Minus } from '../icons'
 import { cn } from '../lib/utils'
 
 const checkboxVariants = cva(

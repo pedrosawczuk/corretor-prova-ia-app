@@ -1,7 +1,7 @@
 'use client'
 
 import { Button, toast } from '@app/ui'
-import { Camera, ImageUp, Loader2 } from 'lucide-react'
+import { Camera, ImageUp, Loader2 } from '@app/ui/icons'
 import * as React from 'react'
 import { useCamera } from '@/hooks/use-camera'
 import { validateGalleryFile } from './corrigir-prova-camera.utils'

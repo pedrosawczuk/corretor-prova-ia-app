@@ -1,7 +1,7 @@
 import * as SelectPrimitive from '@radix-ui/react-select'
 import { cva, type VariantProps } from 'class-variance-authority'
-import { AlertCircle, Check, ChevronDown, ChevronUp } from 'lucide-react'
 import * as React from 'react'
+import { AlertCircle, Check, ChevronDown, ChevronUp } from '../icons'
 import { cn } from '../lib/utils'
 
 const selectTriggerVariants = cva(

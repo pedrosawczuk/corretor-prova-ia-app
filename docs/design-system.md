@@ -84,8 +84,8 @@
 
 ## 6. Official Iconography Guidelines
 
-- **Official Icon Package:** `Lucide Icons` (`lucide-react`)
-- **Default Stroke Style:** Continuous outline with stroke width of `1.5px`.
+- **Official Icon Package:** biblioteca própria (`@app/ui/icons`, em `packages/ui/src/icons`)
+- **Default Stroke Style:** Continuous outline with stroke width of `1.75px`.
 - **Optical Bounding Box:** Base `24x24px` square frame with `2px` internal optical padding.
 
 ### Standard Icon Size Metrics:

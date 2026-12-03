@@ -9,7 +9,7 @@ import {
 	DialogTitle,
 	toast,
 } from '@app/ui'
-import { Pencil } from 'lucide-react'
+import { Pencil } from '@app/ui/icons'
 import { useUpdateAdminSubject } from '@/hooks/use-admin-subjects'
 import type { Subject } from '@/hooks/use-subjects'
 import { toastApiError } from '@/lib/api-error-handler'

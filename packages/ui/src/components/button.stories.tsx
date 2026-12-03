@@ -13,7 +13,7 @@ import {
 	Settings,
 	Sparkles,
 	Trash2,
-} from 'lucide-react'
+} from '../icons'
 import { Button } from './button'
 
 const meta: Meta<typeof Button> = {

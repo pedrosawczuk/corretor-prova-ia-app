@@ -35,7 +35,7 @@ import {
 	Sparkles,
 	Trash2,
 	X,
-} from 'lucide-react'
+} from '@app/ui/icons'
 import * as React from 'react'
 import {
 	useDeleteQuestion,

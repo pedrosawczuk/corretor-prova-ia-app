@@ -12,7 +12,7 @@ import {
 	AlertDialogTitle,
 	toast,
 } from '@app/ui'
-import { CalendarClock } from 'lucide-react'
+import { CalendarClock } from '@app/ui/icons'
 import { useCancelSubscription } from '@/hooks/use-billing'
 import { toastApiError } from '@/lib/api-error-handler'
 import { formatDate } from '@/lib/date'

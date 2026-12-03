@@ -10,7 +10,7 @@ import {
 	Skeleton,
 	toast,
 } from '@app/ui'
-import { Ban, RotateCw } from 'lucide-react'
+import { Ban, RotateCw } from '@app/ui/icons'
 import * as React from 'react'
 import {
 	type AdminInvite,

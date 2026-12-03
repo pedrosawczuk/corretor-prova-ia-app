@@ -17,7 +17,6 @@ import {
 	Input,
 	toast,
 } from '@app/ui'
-import { zodResolver } from '@hookform/resolvers/zod'
 import {
 	BadgeCheck,
 	Camera,
@@ -28,7 +27,8 @@ import {
 	Save,
 	ShieldAlert,
 	User,
-} from 'lucide-react'
+} from '@app/ui/icons'
+import { zodResolver } from '@hookform/resolvers/zod'
 import { useRouter } from 'next/navigation'
 import * as React from 'react'
 import { useForm } from 'react-hook-form'

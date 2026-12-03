@@ -13,7 +13,7 @@ import {
 	RadioGroupItem,
 	toast,
 } from '@app/ui'
-import { ArrowLeftRight } from 'lucide-react'
+import { ArrowLeftRight } from '@app/ui/icons'
 import * as React from 'react'
 import type { RecurringPlanSlug } from '@/hooks/use-billing'
 import { useChangePlan } from '@/hooks/use-billing'

@@ -8,8 +8,8 @@ import {
 	CardTitle,
 	toast,
 } from '@app/ui'
+import { CheckCircle2, Loader2 } from '@app/ui/icons'
 import { useQueryClient } from '@tanstack/react-query'
-import { CheckCircle2, Loader2 } from 'lucide-react'
 import Link from 'next/link'
 import * as React from 'react'
 import { apiClient } from '@/lib/api-client'

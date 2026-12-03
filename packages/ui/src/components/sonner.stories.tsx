@@ -5,7 +5,7 @@ import {
 	CheckCircle,
 	Info,
 	Sparkles,
-} from 'lucide-react'
+} from '../icons'
 import { Button } from './button'
 import { Toaster, toast } from './sonner'
 

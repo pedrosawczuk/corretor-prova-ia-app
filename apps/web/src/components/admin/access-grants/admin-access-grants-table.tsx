@@ -10,7 +10,7 @@ import {
 	Skeleton,
 	toast,
 } from '@app/ui'
-import { Ban } from 'lucide-react'
+import { Ban } from '@app/ui/icons'
 import * as React from 'react'
 import {
 	type AdminAccessGrant,
