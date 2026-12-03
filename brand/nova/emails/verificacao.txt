@@ -1,0 +1,12 @@
+Assunto: Confirme seu e-mail na Avallia
+Pré-cabeçalho: Falta um passo para ativar sua conta.
+
+Confirme seu e-mail
+
+Olá, {{nome}}. Confirme este endereço para ativar sua conta.
+
+Confirmar e-mail: {{link_verificacao}}
+
+O link expira em 1 hora. Se você não criou a conta, ignore este e-mail.
+
+Avallia · contato@avallia.app

@@ -1,0 +1,12 @@
+Assunto: Sua cortesia do Pro termina amanhã
+Pré-cabeçalho: Suas turmas e provas continuam salvas.
+
+Sua cortesia termina amanhã
+
+Olá, {{nome}}. Amanhã, {{data_fim}}, sua conta volta para o plano gratuito. Suas turmas e provas continuam salvas.
+
+Assinar o Pro: {{link_planos}}
+
+Ao fim da cortesia, a conta volta para o plano gratuito. Nada é cobrado sem que você assine.
+
+Avallia · contato@avallia.app

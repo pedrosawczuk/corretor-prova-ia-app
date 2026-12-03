@@ -1,0 +1,12 @@
+Assunto: Redefina sua senha da Avallia
+Pré-cabeçalho: O link vale por 1 hora.
+
+Redefinir senha
+
+Olá, {{nome}}. Recebemos um pedido para trocar a senha da sua conta.
+
+Criar nova senha: {{link_redefinicao}}
+
+O link expira em 1 hora. Se não foi você, ignore: sua senha continua a mesma.
+
+Avallia · contato@avallia.app

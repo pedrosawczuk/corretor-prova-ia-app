@@ -1,0 +1,16 @@
+Assunto: Novo login na sua conta Avallia
+Pré-cabeçalho: Confira o dispositivo e o horário.
+
+Novo login na sua conta
+
+Olá, {{nome}}.
+
+Dispositivo: {{dispositivo}}
+Endereço IP: {{ip}}
+Data e hora: {{data_hora}}
+
+Revisar sessões: {{link_seguranca}}
+
+Não foi você? Encerre a sessão e troque sua senha.
+
+Avallia · contato@avallia.app

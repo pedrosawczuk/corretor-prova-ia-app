@@ -1,0 +1,12 @@
+Assunto: Seu convite para o Pro da Avallia: {{meses}} meses
+Pré-cabeçalho: Sem cadastrar cartão.
+
+Você recebeu um convite
+
+Com ele, você usa o plano Pro da Avallia sem pagar por {{meses}} meses e sem cadastrar cartão. Você cria provas com IA e corrige pela foto do celular.
+
+Aceitar convite: {{link_convite}}
+
+O convite vale por {{dias_convite}} dias e só funciona com este e-mail. Se não esperava por ele, ignore.
+
+Avallia · contato@avallia.app

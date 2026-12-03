@@ -1,0 +1,12 @@
+Assunto: Sua cortesia do Pro acaba em 30 dias
+Pré-cabeçalho: O acesso vai até {{data_fim}}.
+
+Faltam 30 dias de cortesia
+
+Olá, {{nome}}. Seu acesso ao plano Pro vai até {{data_fim}}. Se quiser continuar depois, você pode assinar quando preferir.
+
+Ver planos: {{link_planos}}
+
+Ao fim da cortesia, a conta volta para o plano gratuito. Nada é cobrado sem que você assine.
+
+Avallia · contato@avallia.app

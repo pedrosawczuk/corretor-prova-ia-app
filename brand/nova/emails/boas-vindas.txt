@@ -1,0 +1,16 @@
+Assunto: Sua conta na Avallia está pronta
+Pré-cabeçalho: Comece criando uma prova.
+
+Sua conta está pronta
+
+Olá, {{nome}}. O caminho é este:
+
+1. Crie a prova e o gabarito.
+2. Imprima com o QR Code.
+3. Fotografe as folhas. Na dúvida, você decide.
+
+Abrir o painel: {{link_painel}}
+
+Dúvidas? Escreva para contato@avallia.app.
+
+Avallia · contato@avallia.app
